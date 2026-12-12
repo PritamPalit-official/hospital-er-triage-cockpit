@@ -1,0 +1,435 @@
+{
+  "data_source": "Simulated 25k Hospital ER Encounters (12-Month Clinical Schema, seed=42)",
+  "total_encounters": 25000,
+  "executive_overall": {
+    "median_wait_mins": 45.6,
+    "avg_wait_mins": 55.9,
+    "sla_breach_pct": 46.99,
+    "admission_rate_pct": 26.92,
+    "avg_bed_turnover_mins": 30.9,
+    "avg_satisfaction_score": 4.03
+  },
+  "worst_day_hour_slot": {
+    "day": "Fri",
+    "hour": 20,
+    "shift": "Evening 15-23",
+    "encounters": 295,
+    "sla_breach_pct": 82.37,
+    "median_wait_mins": 61.7
+  },
+  "staffing_reallocation_plus2": {
+    "peak_evening_encounters": 8634,
+    "baseline_peak_wait_mins": 71.1,
+    "projected_peak_wait_mins": 52.6,
+    "wait_time_drop_mins": 18.5,
+    "baseline_peak_breach_pct": 72.56,
+    "projected_peak_breach_pct": 42.98,
+    "breach_pct_point_reduction": 29.58
+  },
+  "acuity_sla_summary": [
+    {
+      "triage_acuity": "Critical",
+      "target_sla_mins": 15,
+      "encounters": 2929,
+      "share_pct": 11.72,
+      "median_wait_mins": 14.2,
+      "avg_wait_mins": 15.7,
+      "sla_breach_pct": 44.79,
+      "admission_rate_pct": 68.04,
+      "avg_satisfaction_score": 4.21
+    },
+    {
+      "triage_acuity": "Urgent",
+      "target_sla_mins": 30,
+      "encounters": 8458,
+      "share_pct": 33.83,
+      "median_wait_mins": 32.8,
+      "avg_wait_mins": 35.9,
+      "sla_breach_pct": 57.25,
+      "admission_rate_pct": 37.7,
+      "avg_satisfaction_score": 4.04
+    },
+    {
+      "triage_acuity": "Semi-Urgent",
+      "target_sla_mins": 60,
+      "encounters": 9147,
+      "share_pct": 36.59,
+      "median_wait_mins": 57.0,
+      "avg_wait_mins": 62.7,
+      "sla_breach_pct": 45.5,
+      "admission_rate_pct": 14.28,
+      "avg_satisfaction_score": 4.02
+    },
+    {
+      "triage_acuity": "Non-Urgent",
+      "target_sla_mins": 120,
+      "encounters": 4466,
+      "share_pct": 17.86,
+      "median_wait_mins": 98.3,
+      "avg_wait_mins": 106.4,
+      "sla_breach_pct": 32.06,
+      "admission_rate_pct": 5.42,
+      "avg_satisfaction_score": 3.92
+    }
+  ],
+  "department_shift_benchmarks": [
+    {
+      "department": "Emergency",
+      "shift_name": "Evening 15-23",
+      "encounters": 3854,
+      "benchmark_avg_wait_mins": 72.9,
+      "median_wait_mins": 61.5,
+      "p90_wait_mins": 139.8,
+      "sla_breach_pct": 73.69,
+      "avg_bed_turnover_mins": 33.4,
+      "admission_rate_pct": 26.28
+    },
+    {
+      "department": "Cardiology",
+      "shift_name": "Evening 15-23",
+      "encounters": 2291,
+      "benchmark_avg_wait_mins": 70.5,
+      "median_wait_mins": 59.4,
+      "p90_wait_mins": 132.6,
+      "sla_breach_pct": 71.93,
+      "avg_bed_turnover_mins": 33.3,
+      "admission_rate_pct": 27.63
+    },
+    {
+      "department": "Neurology",
+      "shift_name": "Evening 15-23",
+      "encounters": 1489,
+      "benchmark_avg_wait_mins": 65.5,
+      "median_wait_mins": 55.4,
+      "p90_wait_mins": 121.3,
+      "sla_breach_pct": 66.42,
+      "avg_bed_turnover_mins": 33.5,
+      "admission_rate_pct": 26.33
+    },
+    {
+      "department": "Orthopedics",
+      "shift_name": "Evening 15-23",
+      "encounters": 1830,
+      "benchmark_avg_wait_mins": 61.4,
+      "median_wait_mins": 51.6,
+      "p90_wait_mins": 115.9,
+      "sla_breach_pct": 58.52,
+      "avg_bed_turnover_mins": 33.3,
+      "admission_rate_pct": 28.2
+    },
+    {
+      "department": "General Practice",
+      "shift_name": "Evening 15-23",
+      "encounters": 2114,
+      "benchmark_avg_wait_mins": 59.1,
+      "median_wait_mins": 49.8,
+      "p90_wait_mins": 109.4,
+      "sla_breach_pct": 54.02,
+      "avg_bed_turnover_mins": 33.2,
+      "admission_rate_pct": 27.34
+    },
+    {
+      "department": "Pediatrics",
+      "shift_name": "Evening 15-23",
+      "encounters": 1295,
+      "benchmark_avg_wait_mins": 54.4,
+      "median_wait_mins": 45.9,
+      "p90_wait_mins": 103.0,
+      "sla_breach_pct": 46.87,
+      "avg_bed_turnover_mins": 33.4,
+      "admission_rate_pct": 26.41
+    },
+    {
+      "department": "Emergency",
+      "shift_name": "Morning 07-15",
+      "encounters": 2761,
+      "benchmark_avg_wait_mins": 52.4,
+      "median_wait_mins": 44.5,
+      "p90_wait_mins": 100.1,
+      "sla_breach_pct": 43.82,
+      "avg_bed_turnover_mins": 28.2,
+      "admission_rate_pct": 27.45
+    },
+    {
+      "department": "Cardiology",
+      "shift_name": "Morning 07-15",
+      "encounters": 1664,
+      "benchmark_avg_wait_mins": 51.3,
+      "median_wait_mins": 43.0,
+      "p90_wait_mins": 97.8,
+      "sla_breach_pct": 40.14,
+      "avg_bed_turnover_mins": 28.5,
+      "admission_rate_pct": 26.68
+    },
+    {
+      "department": "Neurology",
+      "shift_name": "Morning 07-15",
+      "encounters": 1047,
+      "benchmark_avg_wait_mins": 49.3,
+      "median_wait_mins": 40.5,
+      "p90_wait_mins": 96.8,
+      "sla_breach_pct": 35.53,
+      "avg_bed_turnover_mins": 28.4,
+      "admission_rate_pct": 26.46
+    },
+    {
+      "department": "Orthopedics",
+      "shift_name": "Morning 07-15",
+      "encounters": 1298,
+      "benchmark_avg_wait_mins": 46.7,
+      "median_wait_mins": 38.8,
+      "p90_wait_mins": 91.9,
+      "sla_breach_pct": 28.12,
+      "avg_bed_turnover_mins": 28.0,
+      "admission_rate_pct": 26.58
+    },
+    {
+      "department": "General Practice",
+      "shift_name": "Morning 07-15",
+      "encounters": 1446,
+      "benchmark_avg_wait_mins": 43.0,
+      "median_wait_mins": 36.3,
+      "p90_wait_mins": 82.1,
+      "sla_breach_pct": 21.3,
+      "avg_bed_turnover_mins": 28.2,
+      "admission_rate_pct": 25.24
+    },
+    {
+      "department": "Emergency",
+      "shift_name": "Night 23-07",
+      "encounters": 915,
+      "benchmark_avg_wait_mins": 40.6,
+      "median_wait_mins": 34.1,
+      "p90_wait_mins": 76.4,
+      "sla_breach_pct": 16.28,
+      "avg_bed_turnover_mins": 27.7,
+      "admission_rate_pct": 28.74
+    },
+    {
+      "department": "Cardiology",
+      "shift_name": "Night 23-07",
+      "encounters": 544,
+      "benchmark_avg_wait_mins": 39.4,
+      "median_wait_mins": 33.2,
+      "p90_wait_mins": 73.6,
+      "sla_breach_pct": 15.63,
+      "avg_bed_turnover_mins": 28.1,
+      "admission_rate_pct": 26.29
+    },
+    {
+      "department": "Pediatrics",
+      "shift_name": "Morning 07-15",
+      "encounters": 929,
+      "benchmark_avg_wait_mins": 38.9,
+      "median_wait_mins": 32.5,
+      "p90_wait_mins": 71.0,
+      "sla_breach_pct": 17.55,
+      "avg_bed_turnover_mins": 28.3,
+      "admission_rate_pct": 26.7
+    },
+    {
+      "department": "Neurology",
+      "shift_name": "Night 23-07",
+      "encounters": 354,
+      "benchmark_avg_wait_mins": 38.4,
+      "median_wait_mins": 31.6,
+      "p90_wait_mins": 71.5,
+      "sla_breach_pct": 14.12,
+      "avg_bed_turnover_mins": 27.5,
+      "admission_rate_pct": 27.97
+    },
+    {
+      "department": "Orthopedics",
+      "shift_name": "Night 23-07",
+      "encounters": 418,
+      "benchmark_avg_wait_mins": 35.1,
+      "median_wait_mins": 28.9,
+      "p90_wait_mins": 64.2,
+      "sla_breach_pct": 8.37,
+      "avg_bed_turnover_mins": 28.9,
+      "admission_rate_pct": 27.99
+    },
+    {
+      "department": "General Practice",
+      "shift_name": "Night 23-07",
+      "encounters": 455,
+      "benchmark_avg_wait_mins": 30.8,
+      "median_wait_mins": 26.7,
+      "p90_wait_mins": 56.4,
+      "sla_breach_pct": 6.15,
+      "avg_bed_turnover_mins": 28.1,
+      "admission_rate_pct": 25.27
+    },
+    {
+      "department": "Pediatrics",
+      "shift_name": "Night 23-07",
+      "encounters": 296,
+      "benchmark_avg_wait_mins": 30.4,
+      "median_wait_mins": 24.3,
+      "p90_wait_mins": 53.0,
+      "sla_breach_pct": 6.08,
+      "avg_bed_turnover_mins": 28.0,
+      "admission_rate_pct": 27.7
+    }
+  ],
+  "staffing_simulation_table": [
+    {
+      "extra_nurses": 0,
+      "peak_evening_encounters": 8634,
+      "peak_evening_avg_wait_mins": 71.1,
+      "peak_evening_median_wait_mins": 59.8,
+      "peak_evening_sla_breach_pct": 72.56,
+      "overall_avg_wait_mins": 55.9,
+      "overall_sla_breach_pct": 46.99
+    },
+    {
+      "extra_nurses": 1,
+      "peak_evening_encounters": 8634,
+      "peak_evening_avg_wait_mins": 61.2,
+      "peak_evening_median_wait_mins": 51.4,
+      "peak_evening_sla_breach_pct": 58.44,
+      "overall_avg_wait_mins": 52.5,
+      "overall_sla_breach_pct": 42.12
+    },
+    {
+      "extra_nurses": 2,
+      "peak_evening_encounters": 8634,
+      "peak_evening_avg_wait_mins": 52.6,
+      "peak_evening_median_wait_mins": 44.2,
+      "peak_evening_sla_breach_pct": 42.98,
+      "overall_avg_wait_mins": 49.5,
+      "overall_sla_breach_pct": 36.78
+    },
+    {
+      "extra_nurses": 3,
+      "peak_evening_encounters": 8634,
+      "peak_evening_avg_wait_mins": 45.3,
+      "peak_evening_median_wait_mins": 38.0,
+      "peak_evening_sla_breach_pct": 29.0,
+      "overall_avg_wait_mins": 47.0,
+      "overall_sla_breach_pct": 31.95
+    }
+  ],
+  "monthly_trends": [
+    {
+      "arrival_month": "2025-01",
+      "encounters": 2148,
+      "median_wait_mins": 44.0,
+      "avg_wait_mins": 55.2,
+      "sla_breach_pct": 43.99,
+      "admission_rate_pct": 27.09,
+      "avg_bed_turnover_mins": 30.5,
+      "avg_satisfaction_score": 4.06
+    },
+    {
+      "arrival_month": "2025-02",
+      "encounters": 2066,
+      "median_wait_mins": 44.8,
+      "avg_wait_mins": 55.6,
+      "sla_breach_pct": 49.52,
+      "admission_rate_pct": 27.2,
+      "avg_bed_turnover_mins": 30.8,
+      "avg_satisfaction_score": 4.03
+    },
+    {
+      "arrival_month": "2025-03",
+      "encounters": 2286,
+      "median_wait_mins": 45.9,
+      "avg_wait_mins": 56.3,
+      "sla_breach_pct": 49.08,
+      "admission_rate_pct": 26.29,
+      "avg_bed_turnover_mins": 31.0,
+      "avg_satisfaction_score": 4.01
+    },
+    {
+      "arrival_month": "2025-04",
+      "encounters": 2230,
+      "median_wait_mins": 45.2,
+      "avg_wait_mins": 55.7,
+      "sla_breach_pct": 45.29,
+      "admission_rate_pct": 27.0,
+      "avg_bed_turnover_mins": 30.9,
+      "avg_satisfaction_score": 4.04
+    },
+    {
+      "arrival_month": "2025-05",
+      "encounters": 2199,
+      "median_wait_mins": 45.5,
+      "avg_wait_mins": 56.0,
+      "sla_breach_pct": 45.61,
+      "admission_rate_pct": 27.42,
+      "avg_bed_turnover_mins": 30.6,
+      "avg_satisfaction_score": 4.04
+    },
+    {
+      "arrival_month": "2025-06",
+      "encounters": 2082,
+      "median_wait_mins": 46.6,
+      "avg_wait_mins": 56.6,
+      "sla_breach_pct": 46.73,
+      "admission_rate_pct": 26.03,
+      "avg_bed_turnover_mins": 31.0,
+      "avg_satisfaction_score": 4.03
+    },
+    {
+      "arrival_month": "2025-07",
+      "encounters": 2028,
+      "median_wait_mins": 45.3,
+      "avg_wait_mins": 54.4,
+      "sla_breach_pct": 46.79,
+      "admission_rate_pct": 27.81,
+      "avg_bed_turnover_mins": 30.9,
+      "avg_satisfaction_score": 4.04
+    },
+    {
+      "arrival_month": "2025-08",
+      "encounters": 2059,
+      "median_wait_mins": 45.5,
+      "avg_wait_mins": 55.6,
+      "sla_breach_pct": 49.3,
+      "admission_rate_pct": 26.52,
+      "avg_bed_turnover_mins": 31.2,
+      "avg_satisfaction_score": 4.03
+    },
+    {
+      "arrival_month": "2025-09",
+      "encounters": 1925,
+      "median_wait_mins": 46.5,
+      "avg_wait_mins": 55.4,
+      "sla_breach_pct": 45.4,
+      "admission_rate_pct": 26.6,
+      "avg_bed_turnover_mins": 31.1,
+      "avg_satisfaction_score": 4.04
+    },
+    {
+      "arrival_month": "2025-10",
+      "encounters": 2001,
+      "median_wait_mins": 45.9,
+      "avg_wait_mins": 56.0,
+      "sla_breach_pct": 47.33,
+      "admission_rate_pct": 27.64,
+      "avg_bed_turnover_mins": 30.7,
+      "avg_satisfaction_score": 4.02
+    },
+    {
+      "arrival_month": "2025-11",
+      "encounters": 1896,
+      "median_wait_mins": 47.5,
+      "avg_wait_mins": 57.5,
+      "sla_breach_pct": 47.2,
+      "admission_rate_pct": 26.53,
+      "avg_bed_turnover_mins": 30.9,
+      "avg_satisfaction_score": 4.03
+    },
+    {
+      "arrival_month": "2025-12",
+      "encounters": 2080,
+      "median_wait_mins": 45.0,
+      "avg_wait_mins": 57.0,
+      "sla_breach_pct": 47.69,
+      "admission_rate_pct": 26.92,
+      "avg_bed_turnover_mins": 30.9,
+      "avg_satisfaction_score": 4.03
+    }
+  ]
+}

@@ -5,6 +5,8 @@
 ![Tableau](https://img.shields.io/badge/BI-Tableau%20Public%20LOD-E97627)
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B)
 
+**Live Streamlit App:** [https://pritampalit-official-hospital-er-triage-cockpit-app-lt53bf.streamlit.app/](https://pritampalit-official-hospital-er-triage-cockpit-app-lt53bf.streamlit.app/)
+
 An end-to-end clinical operations warehouse and interactive staffing cockpit analyzing **25,000 hospital Emergency Room encounters** across 12 full months (`2025-01` – `2025-12`). Raw timestamps are standardized in DuckDB SQL (`sql/prep_er_encounters.sql`) into clinical 8-hour shifts (`Morning 07-15`, `Evening 15-23`, `Night 23-07`) with **acuity-adjusted SLA targets** (`15m` Critical, `30m` Urgent, `60m` Semi-Urgent, `120m` Non-Urgent), feeding **Tableau Public FIXED LOD views**, a **Peak Evening Staffing Simulator (`+0` to `+3` triage nurses)**, and an interactive **Streamlit** dashboard.
 
 > **Dataset & Tableau Public Instructions:** Place any Kaggle Hospital ER CSV in `data/raw/er_encounters_raw.csv` to rebuild from raw patient logs; otherwise [`erkit/simulate.py`](erkit/simulate.py) generates the deterministic **25,000-encounter (`seed=42`)** clean warehouse export directly at [`data/er_encounters_clean.csv`](data/er_encounters_clean.csv). Follow [`tableau/tableau_er_triage_spec.md`](tableau/tableau_er_triage_spec.md) to import `data/er_encounters_clean.csv` into **Tableau Public** and publish Views 1–3 with live Parameters and FIXED LOD expressions.
